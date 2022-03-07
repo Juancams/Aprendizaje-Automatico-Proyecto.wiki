@@ -6,3 +6,5 @@ Para abordar dicha idea al completo, nos resultaba un poco costoso y lioso de en
 Para entender el porqué de la complejidad del Snake, primero tenemos que entender la teoría en la que nos hemos basado y como hemos ido aplicando esta paso a paso para abordar nuestro Pacman automático.
 
 Para resolver cualquiera de las dos variantes, nos hemos basado en la técnica de Aprendizaje por Refuerzo, una técnica que consiste en someter al agente a una serie de entrenamientos hasta alcanzar una media o el mejor resultado posible.
+
+Para explicar con claridad el procedimiento, hemos seguido el método científico.
