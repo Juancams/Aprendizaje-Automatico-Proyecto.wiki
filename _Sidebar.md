@@ -3,10 +3,6 @@
 * [**Home**](https://github.com/Juancams/Aprendizaje-Automatico-Proyecto/wiki)
 
 * [**Planteamiento del problema**](https://github.com/Juancams/Aprendizaje-Automatico-Proyecto/wiki/Planteamiento-del-problema)
-    -  Pacman sin paredes - Una comida
-    -  Pacman con paredes - Una comida
-    -  Pacman con paredes - Varias comidas
-    -  Pacman con paredes y obstáculos - Varias comidas
 
 * [**Búsqueda de información**](https://github.com/Juancams/Aprendizaje-Automatico-Proyecto/wiki/B%C3%BAsqueda-de-informaci%C3%B3n)
 
